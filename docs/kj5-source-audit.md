@@ -13,7 +13,7 @@ The audit found:
 - a repository described as a KJ5 kernel tree, whose visible top-level contents include a prebuilt `Image.gz`, `dtbo.img`, DTB files, ramdisk modules, and kernel headers;
 - a separate generated TWRP device tree described as untested.
 
-No exact KJ5-OP V2083 build/test record, verified stock-package checksum, official KJ5 kernel-source archive, or confirmed restoration procedure was established in this audit.
+No exact KJ5-OP V2083 build/test record, verified full stock-firmware package checksum, official KJ5 kernel-source archive, or confirmed restoration procedure was established in this audit. Public OTA metadata also shows that the KJ5-OP and KJ5-IN product variants are distinct; the incremental OTA record whose source build is `250908V2083` identifies its precondition fingerprint as KJ5-IN, not the owner's KJ5-OP fingerprint. It is therefore not evidence of an update package for this phone.
 
 ## Source inventory
 
@@ -33,6 +33,17 @@ No exact KJ5-OP V2083 build/test record, verified stock-package checksum, offici
 3. Community device/vendor trees may target a different KJ5 software revision or regional variant. A matching codename alone does not establish compatibility with product `KJ5-OP` build `250908V2083`.
 4. The existence of a generated recovery tree does not establish that recovery can boot, decrypt data, mount the correct partitions, or restore the exact stock firmware.
 5. A repository label such as “kernel tree” is not proof that it contains the complete corresponding kernel source or that its binary artifacts match the owner's installed kernel.
+6. The inspected community `BoardConfig.mk` sets `androidboot.selinux=permissive` and uses AOSP test AVB keys. These settings weaken the security model and are not suitable as a release configuration.
+7. Public device-specification references disagree on the precise MediaTek identifier (`mt6768` platform versus MT6769-family SoC naming). This reinforces that the exact board/SoC identity must come from authoritative device/kernel evidence, not a generic marketing or property string.
+8. An OTA catalogue lists separate KJ5-OP and KJ5-IN update tracks. The observed `250908V2083` → `260112V2115` incremental record has a KJ5-IN precondition even though its partition metadata includes KJ5-OP-labelled partitions. This mixed metadata must not be interpreted as an installable KJ5-OP update; incremental OTAs require an exact source state and are not full stock firmware.
+
+## Variant and firmware evidence
+
+- [OTAChecker KJ5 device index](https://otachecker.com/device/TECNO/TECNO-KJ5) lists KJ5-OP and KJ5-IN as separate product tracks. This is a third-party OTA catalogue, not an official TECNO download portal.
+- [OTAChecker OTA record](https://otachecker.com/ota/9719/TECNO-KJ5-250908V2083-to-260112V2115) records an incremental update whose precondition is `TECNO/KJ5-IN/.../250908V2083`, while some postcondition partition entries are labelled KJ5-OP. This mixed metadata is insufficient to establish applicability to the owner's KJ5-OP device.
+- [Public KJ5 device specification](https://specdeviceinfo.com/devices/tecno/tecno-kj5-108188/) reports `mt6768` as platform and an MT6769-family SoC identifier. This is secondary-source information and does not replace authoritative board identification.
+
+Do not download or apply an incremental OTA based on a shared build-number substring. The complete source fingerprint, product variant, partition state, and vendor build must match exactly.
 
 ## Current decision
 
