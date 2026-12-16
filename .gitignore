@@ -1,0 +1,8 @@
+# Local device reports may contain identifying device properties.
+reports/local/
+*.img
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.7z
