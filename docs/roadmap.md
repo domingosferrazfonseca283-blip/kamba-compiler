@@ -5,6 +5,8 @@
 - [x] Record the device properties reported by the owner.
 - [x] Establish a strict no-flash/no-format safety boundary.
 - [x] Add a read-only Termux diagnostic script.
+- [x] Document the Termux clone/update workflow and private report collection.
+- [x] Ignore local device reports and firmware archives in Git.
 - [ ] Attach verifiable upstream sources and checksums.
 
 Exit criterion: device facts and unknowns are clearly separated.
