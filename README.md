@@ -20,6 +20,7 @@ The practical first target is an Android Open Source Project (AOSP)-based build 
 ## Repository layout
 
 - `docs/device-support.md` — known device facts and unknowns.
+- `docs/kj5-source-audit.md` — public KJ5 community source inventory, findings, and unresolved compatibility/safety gates.
 - `docs/roadmap.md` — staged development plan and acceptance criteria.
 - `docs/build-host.md` — host requirements and technical gates for AOSP compilation.
 - `docs/termux-workflow.md` — clone, update, and use the project from Termux.
