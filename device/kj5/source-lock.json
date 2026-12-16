@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "project": "KambaOS",
+  "target": {
+    "manufacturer": "TECNO",
+    "model": "Spark 20",
+    "product": "KJ5-OP",
+    "reported_build": "KJ5-H6931ABCDEFGHI-T-OP-250908V2083"
+  },
+  "policy": {
+    "integration_status": "blocked_pending_provenance_and_variant_validation",
+    "physical_device_testing": "not_authorized",
+    "binary_artifacts_downloaded_or_validated": false,
+    "note": "Commit pins are review references only. They do not prove compatibility, provenance, licensing, or buildability."
+  },
+  "sources": [
+    {
+      "component": "device_tree",
+      "repository": "XTENSEI/android_device_tecno_KJ5",
+      "url": "https://github.com/XTENSEI/android_device_tecno_KJ5",
+      "reviewed_commit": "142d0de25d37bf2c946f1519dece85eeaf2af117",
+      "status": "reference_only",
+      "target_variant_confirmed": false
+    },
+    {
+      "component": "vendor_tree",
+      "repository": "XTENSEI/android_vendor_tecno_KJ5",
+      "url": "https://github.com/XTENSEI/android_vendor_tecno_KJ5",
+      "reviewed_commit": "dd3546037a51a3507cf5b8a8f09b9cfdd7511c01",
+      "status": "reference_only",
+      "target_variant_confirmed": false
+    },
+    {
+      "component": "kernel_artifacts_or_source",
+      "repository": "XTENSEI/android_device_tecno_KJ5-kernel",
+      "url": "https://github.com/XTENSEI/android_device_tecno_KJ5-kernel",
+      "reviewed_commit": "45e92d298e4d22e9dea9bbaafb3ad58d056d5f02",
+      "status": "reference_only",
+      "complete_kernel_source_confirmed": false
+    },
+    {
+      "component": "alternate_device_tree",
+      "repository": "tecno-mt6768/lineage_device_tecno_TECNO-KJ5",
+      "url": "https://github.com/tecno-mt6768/lineage_device_tecno_TECNO-KJ5",
+      "reviewed_commit": "6615f93e6bc5694afb685c285afde847a2dd9599",
+      "status": "reference_only",
+      "target_variant_confirmed": false
+    },
+    {
+      "component": "recovery_device_tree",
+      "repository": "TKJ5Dev/twrp_KJ5",
+      "url": "https://github.com/TKJ5Dev/twrp_KJ5",
+      "reviewed_commit": "af7cb8a8f2ca1f11fc56478458274eefe34dce6f",
+      "status": "reference_only",
+      "tested_recovery_confirmed": false
+    }
+  ],
+  "required_evidence_before_integration": [
+    "exact KJ5-OP firmware fingerprint and authoritative source",
+    "artifact-level SHA-256 hashes and provenance",
+    "matching kernel source, configuration, release, DTB/DTBO, and module metadata",
+    "vendor component extraction origin and redistribution rights",
+    "boot image header and partition layout from matching firmware",
+    "documented official bootloader policy and independently reviewed restoration route"
+  ]
+}
