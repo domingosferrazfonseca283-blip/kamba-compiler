@@ -1,0 +1,32 @@
+# KambaOS — TECNO Spark 20 (KJ5)
+
+KambaOS is an experimental, device-focused operating-system project for researching a maintainable Android-based system for the **TECNO Spark 20, model KJ5**.
+
+> **Status: research/scaffolding only. This repository does not contain a bootable ROM.**
+>
+> The device currently reports Android 13 (SDK 33), ARM64, MediaTek MT6768, Treble enabled, VNDK 31, dynamic partitions, A/B slots, and a locked bootloader. The reported build is `KJ5-H6931ABCDEFGHI-T-OP-250908V2083`.
+
+## Project direction
+
+The practical first target is an Android Open Source Project (AOSP)-based build or GSI research—not a from-scratch Linux port. A working device build requires verified KJ5-specific kernel sources, device configuration, vendor interface details, proprietary vendor components where legally obtainable, and a tested recovery path.
+
+## Safety boundary
+
+- No partition flashing, formatting, bootloader unlocking, or verified-boot changes are part of this repository's setup.
+- Never use images made for another device or for a different KJ5 firmware revision without evidence of compatibility.
+- Keep a verified stock firmware package and a tested restoration procedure before any future device modification.
+- Treat all device properties collected from Android as clues, not proof that a ROM will boot.
+
+## Repository layout
+
+- `docs/device-support.md` — known device facts and unknowns.
+- `docs/roadmap.md` — staged development plan and acceptance criteria.
+- `scripts/collect-device-info.sh` — read-only diagnostic collector for Termux/Android.
+
+## First milestone
+
+Build a reliable, reproducible device research dossier. Do not attempt to build or flash images until the required KJ5-specific sources and recovery procedure are verified.
+
+## Contributions
+
+Record source URLs, exact firmware versions, checksums, and test conditions for every technical claim. Do not commit proprietary firmware blobs, keys, personal data, or unlicensed vendor files.
