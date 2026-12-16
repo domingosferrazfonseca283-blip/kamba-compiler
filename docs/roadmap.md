@@ -8,7 +8,8 @@
 - [x] Document the Termux clone/update workflow and private report collection.
 - [x] Ignore local device reports and firmware archives in Git.
 - [x] Inventory public KJ5 community device, vendor, kernel-artifact, and recovery repositories; document evidence gaps.
-- [ ] Verify upstream commit provenance and checksums for all source and binary inputs.
+- [x] Record reviewed upstream commit IDs and define component provenance/acceptance gates (`docs/component-acceptance.md`).
+- [ ] Verify source history, provenance, and checksums for candidate source and binary inputs.
 
 Exit criterion: device facts and unknowns are clearly separated.
 
@@ -19,7 +20,7 @@ Exit criterion: device facts and unknowns are clearly separated.
 
 - [ ] Identify the exact MTK platform/board variant from reliable sources.
 - [ ] Locate matching KJ5-OP V2083 stock firmware and verify its provenance and checksum.
-- [ ] Locate kernel source, kernel config, DTS/DTBO, and vendor module sources.
+- [ ] Locate complete matching kernel source, kernel config, DTS/DTBO, and vendor module sources; keep prebuilt-only artifacts explicitly unapproved.
 - [ ] Determine boot image layout and dynamic partition metadata from trusted documentation or authorized read-only inspection.
 - [ ] Confirm the official bootloader unlock policy.
 
