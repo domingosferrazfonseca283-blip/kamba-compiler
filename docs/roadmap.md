@@ -15,6 +15,7 @@ Exit criterion: device facts and unknowns are clearly separated.
 ## Phase 1 — Device enablement research
 
 - [x] Identify public community repositories that claim KJ5 device/vendor/kernel/recovery support; record that their exact KJ5-OP V2083 compatibility is unverified (`docs/kj5-source-audit.md`).
+- [x] Document the KJ5-OP vs KJ5-IN variant distinction and the OTA metadata mismatch; prohibit assumptions based only on the shared incremental build string.
 
 - [ ] Identify the exact MTK platform/board variant from reliable sources.
 - [ ] Locate matching KJ5-OP V2083 stock firmware and verify its provenance and checksum.
