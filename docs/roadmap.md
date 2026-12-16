@@ -13,6 +13,7 @@
 - [x] Review pinned XTENSEI product/board configuration and record the V1871 Android 12 fingerprint mismatch against the owner's V2083 Android 13 build (`docs/community-tree-review.md`).
 - [x] Compare the pinned alternate KJ5 tree; document conflicting boot header/recovery/partition declarations and retain both trees as reference-only (`docs/community-tree-comparison.md`).
 - [x] Audit the public KJ5 kernel repository; document that its visible contents are prebuilt artifacts/support files and a kernel-header package, not demonstrated complete buildable source (`docs/kj5-kernel-source-audit.md`).
+- [x] Corroborate the exact KJ5-OP V2083 fingerprint against third-party OTA indexes and document why this does not verify firmware authenticity, checksums, or partition layout (`docs/v2083-firmware-evidence.md`).
 - [ ] Verify source history, provenance, and checksums for candidate source and binary inputs.
 
 Exit criterion: device facts and unknowns are clearly separated.
