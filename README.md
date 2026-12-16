@@ -22,6 +22,7 @@ The practical first target is an Android Open Source Project (AOSP)-based build 
 - `docs/device-support.md` — known device facts and unknowns.
 - `docs/kj5-source-audit.md` — public KJ5 community source inventory, findings, and unresolved compatibility/safety gates.
 - `docs/component-acceptance.md` — pinned source snapshots and acceptance gates for device, kernel, DTB/DTBO, modules, vendor components, and firmware.
+- `docs/community-tree-review.md` — pinned review of the XTENSEI KJ5 tree, including the Android 12/V1871 versus owner Android 13/V2083 mismatch.
 - `device/kj5/source-lock.json` — machine-readable record of reviewed upstream commit pins and blocked integration status.
 - `docs/roadmap.md` — staged development plan and acceptance criteria.
 - `docs/build-host.md` — host requirements and technical gates for AOSP compilation.
