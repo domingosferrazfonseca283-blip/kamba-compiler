@@ -10,6 +10,7 @@
 - [x] Inventory public KJ5 community device, vendor, kernel-artifact, and recovery repositories; document evidence gaps.
 - [x] Record reviewed upstream commit IDs and define component provenance/acceptance gates (`docs/component-acceptance.md`).
 - [x] Add machine-readable source snapshot manifest (`device/kj5/source-lock.json`); all community sources remain reference-only.
+- [x] Review pinned XTENSEI product/board configuration and record the V1871 Android 12 fingerprint mismatch against the owner's V2083 Android 13 build (`docs/community-tree-review.md`).
 - [ ] Verify source history, provenance, and checksums for candidate source and binary inputs.
 
 Exit criterion: device facts and unknowns are clearly separated.
