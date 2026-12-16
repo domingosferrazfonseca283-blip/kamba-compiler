@@ -21,7 +21,9 @@ The practical first target is an Android Open Source Project (AOSP)-based build 
 
 - `docs/device-support.md` — known device facts and unknowns.
 - `docs/roadmap.md` — staged development plan and acceptance criteria.
+- `docs/build-host.md` — host requirements and technical gates for AOSP compilation.
 - `scripts/collect-device-info.sh` — read-only diagnostic collector for Termux/Android.
+- `scripts/check-build-host.sh` — read-only preflight for a Linux AOSP build host (run with `bash`).
 
 ## First milestone
 
